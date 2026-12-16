@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+scikit-fuzzy
+networkx
+deap
+joblib
+matplotlib
